@@ -1,2 +1,17 @@
-# AI-BASED-DATA-QUALITY-TESTING-FRAMEWORK-FOR-ETL-SYSTEMS
-Research &amp; Architectural Framework for an AI-driven Data Quality Testing System. Bridging ETL validation with Machine Learning to automate anomaly detection in Cloud Data Warehouses (Snowflake/SQL). Developed for PGDM IT, focusing on predictive reliability and automated data reconciliation for enterprise-scale ETL pipelines.
+# AI-Based Data Quality Testing Framework for ETL Systems
+  PGDM Research Project | Information Technology
+
+# Project Objective
+This research project proposes a framework for integrating Machine Learning into modern ETL pipelines. It focuses on shifting from manual SQL-based validation to automated anomaly detection and predictive data reliability, specifically for Cloud Data Warehouse environments like Snowflake.
+
+# Key Research Pillars
+- Automated Anomaly Detection: Using ML models to identify data drifts that standard constraints miss.
+- Predictive Quality Scoring: Quantifying data trust before it reaches production.
+- Architectural Design:A blueprint for AI-driven validation in Stage, Fact, and Dimensional layers.
+
+#Full Report
+Click here to view the Full Project Report PDF (AI BASED DATA QUALITY TESTING FRAMEWORK FOR ETL SYSTEMS.pdf)
+
+---
+Note: This repository contains the formal research and design methodology. 
+It serves as a bridge between traditional QA Lead practices and modern Data Reliability Engineering.
