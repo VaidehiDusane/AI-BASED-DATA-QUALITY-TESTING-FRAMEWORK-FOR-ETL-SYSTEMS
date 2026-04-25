@@ -10,7 +10,7 @@ This research project proposes a framework for integrating Machine Learning into
 - Architectural Design:A blueprint for AI-driven validation in Stage, Fact, and Dimensional layers.
 
 #Full Report
-Click here to view the Full Project Report PDF (AI BASED DATA QUALITY TESTING FRAMEWORK FOR ETL SYSTEMS.pdf)
+Click here to view the Full Project Report PDF [AI BASED DATA QUALITY TESTING FRAMEWORK FOR ETL SYSTEMS.pdf](https://github.com/VaidehiDusane/AI-BASED-DATA-QUALITY-TESTING-FRAMEWORK-FOR-ETL-SYSTEMS/blob/main/AI%20BASED%20DATA%20QUALITY%20TESTING%20FRAMEWORK%20FOR%20ETL%20SYSTEMS.pdf)
 
 ---
 Note: This repository contains the formal research and design methodology. 
